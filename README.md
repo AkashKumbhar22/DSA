@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/AkashKumbhar22/DSA/tree/master/0015-3sum) |
 | [0031-next-permutation](https://github.com/AkashKumbhar22/DSA/tree/master/0031-next-permutation) |
+| [0344-reverse-string](https://github.com/AkashKumbhar22/DSA/tree/master/0344-reverse-string) |
 ## Sorting
 |  |
 | ------- |
@@ -64,4 +65,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/AkashKumbhar22/DSA/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AkashKumbhar22/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## String
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/AkashKumbhar22/DSA/tree/master/0344-reverse-string) |
 <!---LeetCode Topics End-->
