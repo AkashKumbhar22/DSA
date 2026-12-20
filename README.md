@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/AkashKumbhar22/DSA/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/AkashKumbhar22/DSA/tree/master/0015-3sum) |
 | [0031-next-permutation](https://github.com/AkashKumbhar22/DSA/tree/master/0031-next-permutation) |
 | [0053-maximum-subarray](https://github.com/AkashKumbhar22/DSA/tree/master/0053-maximum-subarray) |
@@ -70,6 +71,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/AkashKumbhar22/DSA/tree/master/0014-longest-common-prefix) |
 | [0242-valid-anagram](https://github.com/AkashKumbhar22/DSA/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/AkashKumbhar22/DSA/tree/master/0344-reverse-string) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/AkashKumbhar22/DSA/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
